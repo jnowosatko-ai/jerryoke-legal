@@ -11,7 +11,7 @@
   <header>
     <a class="brand" href="index.html">JerryOke</a>
     <h1>Privacy Policy</h1>
-    <p class="meta">Effective date: 15 September 2026</p>
+    <p class="meta">Effective date: 14 October 2026</p>
     <nav class="site" aria-label="Site">
       <a href="index.html">Home</a>
       <a href="support.html">Support</a>
@@ -21,40 +21,68 @@
     <p>JerryOke is provided by <strong>Jerome Nowosatko</strong>, an individual. This policy describes how the JerryOke iPhone app handles information.</p>
 
     <h2>What JerryOke is</h2>
-    <p>JerryOke is a local-first karaoke companion. It helps you keep song lists and find karaoke venues. It does not require an account or login.</p>
+    <p>JerryOke is a local-first karaoke companion. You can keep Catalog and Practice lists, identify a playing song, get on-device pitch coaching, log nights, and find karaoke venues. It does not require an account or login. There is no JerryOke server and no JerryOke account.</p>
 
     <h2>Information stored on your iPhone</h2>
-    <p>Song lists and other app data you create are stored on your iPhone. They are not uploaded to a JerryOke server, and this version of the app does not create a JerryOke account.</p>
-    <p>If you have iCloud enabled, those catalogs may also sync or be included in an Apple iCloud backup, as described below. You may also choose to write an optional catalog backup file to iCloud Drive.</p>
-    <p>If you delete JerryOke, locally stored lists and app data are deleted with the app. Any iCloud backup or iCloud Drive file remains under your Apple account until you remove it.</p>
+    <p>Song lists, keys you type, set-lists, night logs, venue notes, and coaching charts you create are stored on your iPhone. They are not uploaded to a JerryOke server.</p>
+    <p>If you have iCloud enabled, that on-device catalog may also be included in an Apple iCloud Backup of the app, as described below.</p>
+    <p>If you delete JerryOke, locally stored lists and app data are deleted with the app. Any iCloud copy of that data remains under your Apple account until you remove it.</p>
 
     <h2>iCloud</h2>
-    <p>If iCloud is enabled on your device, your JerryOke catalogs may sync or be backed up through Apple iCloud. JerryOke does not operate its own account system or server. Apple processes iCloud data under Apple’s privacy practices.</p>
-    <p>This version can also write an optional catalog backup file to iCloud Drive Documents at <strong>JerryOke/catalog-export.csv</strong>. That file may include song fields you keep in the catalog, such as Title, Artist, Key, Catalog or Practice status, tags, range, and YouTube ids. The file is stored in your iCloud Drive, not in a JerryOke account.</p>
+    <p>JerryOke does not create a JerryOke account. If iCloud is enabled on your device, two Apple iCloud features may apply:</p>
+    <ul>
+      <li><strong>iCloud Backup.</strong> Your on-device JerryOke library (catalogs, set-lists, nights, venue notes, coaching takes) may be included in an Apple iCloud Backup of the iPhone, the same way other apps are backed up.</li>
+      <li><strong>iCloud Drive Documents file.</strong> JerryOke can write a catalog backup/sync file at <code>JerryOke/catalog-export.csv</code> in the app’s iCloud Drive Documents folder. The file includes Title, Artist, Key, status (Catalog or Practice), and other song fields you enter or that the app records (such as tags, vocal range, YouTube IDs, and practice or performance dates). You can also export it from Home. This is your Apple iCloud Drive file, not a JerryOke-hosted catalog.</li>
+    </ul>
+    <p>Apple processes iCloud Backup and iCloud Drive under Apple’s privacy practices. If iCloud Drive is signed out or unavailable, the CSV write is skipped and your songs stay on the iPhone.</p>
+
+    <h2>Microphone</h2>
+    <p>JerryOke uses the microphone only when you start one of these features:</p>
+    <ul>
+      <li><strong>Listen</strong> (song identification) with Apple ShazamKit. Audio captured for identification may be processed by Apple’s Shazam service. It is not sent to a JerryOke server.</li>
+      <li><strong>On-device coaching</strong> that measures pitch and loudness while you sing. This stays on your iPhone.</li>
+      <li><strong>On-device pitch pipe / current-note.</strong> This stays on your iPhone.</li>
+    </ul>
+    <p>Coaching and the pitch pipe do not send microphone audio to a JerryOke server. They do not score your singing against YouTube or a licensed melody catalog.</p>
 
     <h2>Location</h2>
-    <p>Location access is optional. If you allow <strong>When In Use</strong> location, JerryOke uses it only to help find karaoke venues.</p>
-    <p>If location is off or not granted, the map defaults to Colorado Springs.</p>
+    <p>Location access is optional. If you allow <strong>When In Use</strong> location, JerryOke uses it only to help find karaoke venues, show about how far they are, and fill a night-log venue name from Apple Maps.</p>
+    <p>If you decline, you type the venue yourself. The map still works and centers on Colorado Springs, Colorado.</p>
 
     <h2>Maps</h2>
-    <p>The in-app map is provided by Apple MapKit. Apple may process map-related requests under Apple’s privacy practices.</p>
+    <p>The in-app map and venue name lookup use Apple MapKit. Apple may process map-related requests under Apple’s privacy practices.</p>
 
     <h2>YouTube</h2>
-    <p>JerryOke can open YouTube outbound in the YouTube app or in Safari. This version does not play YouTube videos in-app, does not download videos, and does not provide lyrics.</p>
-    <p>If a YouTube Data API key is configured, JerryOke may send search queries to the YouTube Data API to find videos. Google and YouTube may process those queries under their own terms and privacy policies.</p>
+    <p>JerryOke opens YouTube outbound in the YouTube app or in Safari. It does not play YouTube in-app, does not embed YouTube, does not download videos or karaoke audio, and does not provide lyrics.</p>
+    <p>If a YouTube Data API key is configured in a given build, JerryOke may send search queries (title and artist) to the YouTube Data API to find original or karaoke video IDs. Google and YouTube may process those queries under their own terms and privacy policies. You can always paste a YouTube ID yourself. Auto-fill and Update Catalog fill a missing original link and a missing karaoke link, and they leave a link you already set.</p>
 
-    <h2>Microphone and music recognition</h2>
-    <p>This version of JerryOke uses the microphone for:</p>
+    <h2>Musical Key and tempo</h2>
+    <p>You can type Musical Key and tempo (BPM). If Auto-fill on save is on, and a GetSongBPM key is configured in that build, JerryOke may send the song title and artist to GetSongBPM at <code>api.getsong.co</code> to fill an empty key and an empty tempo. It does not replace a key or tempo you already entered. If that service is unavailable, or no key is configured, the fields stay blank for you to type.</p>
+
+    <h2>Auto-fill on save</h2>
+    <p>Auto-fill on save is on unless you turn it off in Settings. After you save a song in Catalog or Practice, JerryOke can fill fields that are still empty. It re-checks each field before writing and does not replace a value you typed. Update Catalog runs the same fill for songs already in the library.</p>
+    <p>Depending on what is still empty, and which keys are configured, that fill can send the song title and artist to:</p>
     <ul>
-      <li><strong>Listen</strong> — song identification with Apple ShazamKit. Audio captured for identification may be processed by Apple. JerryOke does not send this audio to a JerryOke server.</li>
-      <li><strong>On-device coaching</strong> that measures pitch and loudness against the musical Key you typed. This processing stays on your device. It does not send microphone audio to a JerryOke server, and it does not score your singing against YouTube audio or a licensed melody catalog.</li>
+      <li>Apple’s iTunes Search service, for a genre name.</li>
+      <li>GetSongBPM at <code>api.getsong.co</code>, for tempo and musical key only. It is not used for YouTube links.</li>
+      <li>The YouTube Data API, for an original-artist video and a karaoke video.</li>
+      <li>The AI provider you choose in Settings, for genre detail, theme tags, and an estimated vocal range labeled “est.” in the app.</li>
     </ul>
+    <p>The default AI is Grok (xAI), using a key built into the app. That choice sends the song title and artist to xAI. Apple on-device, on iPhones where Apple’s on-device model is available, stays on the iPhone and does not send the song title, artist, or an Ask question off the phone. If you choose your own key, OpenAI, Anthropic (Claude), Google (Gemini), or xAI receive that same song title and artist under the key you entered. A key you enter is stored in the iPhone Keychain for this device only. It is not synced and it is not sent to a JerryOke server. If the provider you chose has no key, or it fails, JerryOke skips that step. It does not switch to the app-funded Grok key.</p>
 
-    <h2>Musical Key</h2>
-    <p>In this version, musical Key is entered by you. JerryOke does not look up Key from GetSongBPM or another key-lookup service.</p>
+    <h2>Ask</h2>
+    <p>If you use Ask, JerryOke sends the song titles, artists, theme tags, and genres for the songs in the scope you choose, plus the question you type, to the same AI provider you chose for auto-fill. It does not send YouTube links, musical keys, notes, practice stats, dates, your name, or a device identifier. Keyword search stays on your iPhone and is not sent.</p>
+    <p>JerryOke sends this only when you run Ask, and only if Ask is turned on. The first time you use a provider, the app explains this and asks you to continue. You can turn Ask off in Settings. Do not type personal information into Ask.</p>
+    <p>When the provider is Grok, the request goes to xAI at api.x.ai. xAI’s current API documentation says xAI does not train on API inputs or outputs without your permission. By default, xAI may keep API requests for a limited time (described as 30 days) for abuse checks, then delete them. The app asks xAI not to store the request for later retrieval. That is not the same as zero data retention, which is a separate setting on the xAI key. OpenAI, Anthropic, and Google process the same kind of text under their own terms when you choose them and save your own key.</p>
+
+    <h2>Send Feedback</h2>
+    <p>Send Feedback lets you email a message to the JerryOke feedback inbox at chief-novus@agentmail.to. The message includes the text you write, the app version, the iOS version, and a reply email only if you type one. It does not include your catalog. You send it with the iPhone Mail app. If Mail is not set up, JerryOke opens a mailto link or copies the message so you can paste it. JerryOke does not run its own mail server and does not embed a mail password or mail API key.</p>
+
+    <h2>Genre lookup</h2>
+    <p>Auto-fill and Update Catalog can send a song’s title and artist to Apple’s iTunes Search service to read a genre name (primaryGenreName). They fill an empty Genre field and do not send the rest of your library. You can also type a genre yourself. A genre you typed is not replaced. If iTunes filled the genre, the AI provider you chose may add a more specific sub-genre after it.</p>
 
     <h2>Analytics, tracking, and advertising</h2>
-    <p>JerryOke does not include analytics, tracking, or ads.</p>
+    <p>JerryOke does not include analytics, tracking, or ads. It does not use the App Tracking Transparency prompt.</p>
 
     <h2>Accounts and servers</h2>
     <p>JerryOke does not require an account or login. There is no JerryOke server. Song lists are not stored on a JerryOke server.</p>

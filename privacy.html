@@ -11,30 +11,74 @@
   <header>
     <a class="brand" href="index.html">JerryOke</a>
     <h1>Privacy Policy</h1>
-    <p class="meta">Effective date: 14 October 2026</p>
+    <p class="meta">Effective date: 1 December 2026</p>
     <nav class="site" aria-label="Site">
       <a href="index.html">Home</a>
       <a href="support.html">Support</a>
     </nav>
   </header>
   <main>
-    <p>JerryOke is provided by <strong>Jerome Nowosatko</strong>, an individual. This policy describes how the JerryOke iPhone app handles information.</p>
+    <p>JerryOke is provided by <strong>Jerome Nowosatko</strong>, an individual. This policy describes how the JerryOke iPhone app handles information, including the optional Social features added in version 1.3.</p>
+
+    <h2>The short version</h2>
+    <ul>
+      <li>Your song catalog, set-lists, night logs, notes, and coaching charts stay on your iPhone (and in your own iCloud, if you use it). They are not uploaded to a JerryOke server.</li>
+      <li>You do not need an account to use JerryOke. An account is optional and is used only for Social friend groups, through Sign in with Apple.</li>
+      <li>If you use the built-in Grok features (Ask and auto-fill), your request goes through a JerryOke server function to xAI. The xAI key is on that server, not in the app.</li>
+      <li>Social groups and check-ins use your precise location while the app is open. JerryOke never uses your location in the background.</li>
+      <li>JerryOke has no ads, no analytics, and no tracking.</li>
+      <li>You can delete your Social account inside the app at any time.</li>
+    </ul>
 
     <h2>What JerryOke is</h2>
-    <p>JerryOke is a local-first karaoke companion. You can keep Catalog and Practice lists, identify a playing song, get on-device pitch coaching, log nights, and find karaoke venues. It does not require an account or login. There is no JerryOke server and no JerryOke account.</p>
+    <p>JerryOke is a karaoke companion. You can keep Catalog and Practice lists, identify a playing song, get on-device pitch coaching, log nights, and find karaoke venues. Version 1.3 adds optional Social groups, where friends who are at the same venue can join a group and check in for the night.</p>
 
     <h2>Information stored on your iPhone</h2>
-    <p>Song lists, keys you type, set-lists, night logs, venue notes, and coaching charts you create are stored on your iPhone. They are not uploaded to a JerryOke server.</p>
-    <p>If you have iCloud enabled, that on-device catalog may also be included in an Apple iCloud Backup of the app, as described below.</p>
+    <p>Song lists, keys you type, set-lists, night logs, venue notes, and coaching charts you create are stored on your iPhone. They are not uploaded to a JerryOke server. Social groups do not read or share your catalog.</p>
     <p>If you delete JerryOke, locally stored lists and app data are deleted with the app. Any iCloud copy of that data remains under your Apple account until you remove it.</p>
 
     <h2>iCloud</h2>
-    <p>JerryOke does not create a JerryOke account. If iCloud is enabled on your device, two Apple iCloud features may apply:</p>
+    <p>If iCloud is enabled on your device, two Apple iCloud features may apply:</p>
     <ul>
       <li><strong>iCloud Backup.</strong> Your on-device JerryOke library (catalogs, set-lists, nights, venue notes, coaching takes) may be included in an Apple iCloud Backup of the iPhone, the same way other apps are backed up.</li>
       <li><strong>iCloud Drive Documents file.</strong> JerryOke can write a catalog backup/sync file at <code>JerryOke/catalog-export.csv</code> in the app’s iCloud Drive Documents folder. The file includes Title, Artist, Key, status (Catalog or Practice), and other song fields you enter or that the app records (such as tags, vocal range, YouTube IDs, and practice or performance dates). You can also export it from Home. This is your Apple iCloud Drive file, not a JerryOke-hosted catalog.</li>
     </ul>
     <p>Apple processes iCloud Backup and iCloud Drive under Apple’s privacy practices. If iCloud Drive is signed out or unavailable, the CSV write is skipped and your songs stay on the iPhone.</p>
+
+    <h2>Your Social account (optional)</h2>
+    <p>Social is the only part of JerryOke that uses an account. You sign in with Sign in with Apple from Settings → Social. Before the first sign-in, JerryOke asks you to confirm that you are 18 or older.</p>
+    <p>When you sign in, JerryOke asks Apple for your <strong>name only</strong>. It does not ask for your email address and does not store an email or a Hide My Email address. JerryOke stores these items in Google Firebase, tied to a Firebase user ID that Firebase creates for you:</p>
+    <ul>
+      <li>the Firebase user ID;</li>
+      <li>your name as Apple provides it (used as a starting point for the name other group members see);</li>
+      <li>the time your Social profile was created;</li>
+      <li>the time you confirmed you are 18 or older.</li>
+    </ul>
+    <p>Signing out of Social does not delete your account or your songs. Songs on your iPhone work the same whether you are signed in or not.</p>
+
+    <h2>Friend groups and check-ins</h2>
+    <p>To start a group, you must be at the venue. JerryOke stores:</p>
+    <ul>
+      <li><strong>The group:</strong> the venue name, the venue location, the ID of the person who started it, when it was started, the number of members, and an invite code. The venue location is the GPS reading from the phone of the person who started the group at that moment. It is not the address of the venue.</li>
+      <li><strong>Each member:</strong> the name that member entered for the group, and when they joined. A list under your account records which groups you belong to.</li>
+      <li><strong>Each check-in:</strong> the night, the time you checked in, whether you opted out for that night, and the GPS reading from your phone at check-in.</li>
+    </ul>
+    <p>Other members of a group can read that group’s venue name, venue location, member names, and the check-in times and locations stored for that group. JerryOke does not track you as you move and does not show a location trail.</p>
+    <p><strong>Joining.</strong> A new person joins by scanning a QR code on a member’s phone. The QR code contains the group ID, the invite code, the venue location, the location of the phone that made the code, and the time it was made. It expires after 10 minutes. Anyone who scans it can read what it contains. To join, both phones must be within about 100 meters of the venue and of each other.</p>
+    <p><strong>Check-in.</strong> If you already belong to a group and open JerryOke within about 100 meters of that group’s venue, JerryOke can check you in for the night. The banner’s “Not tonight” button opts you out of that night. Social check-in uses a GPS reading only if its accuracy is 50 meters or better and it is no more than 30 seconds old.</p>
+    <p>Social groups are for people 18 or older. JerryOke relies on your own declaration and does not check identification.</p>
+
+    <h2>Location</h2>
+    <p>Location access is optional and is <strong>When In Use</strong> only. JerryOke never uses your location in the background. If you allow it, JerryOke uses your location to:</p>
+    <ul>
+      <li>find karaoke venues and show about how far they are;</li>
+      <li>fill a night-log or group venue name from Apple Maps, by sending your location to Apple MapKit to look for nearby venues;</li>
+      <li>set a new group’s venue location, and check that you are within about 100 meters before you join a group or check in.</li>
+    </ul>
+    <p>If you decline, you type the venue yourself, the map centers on Colorado Springs, Colorado, and Social check-in stays off.</p>
+
+    <h2>Camera</h2>
+    <p>JerryOke uses the camera only when you choose to scan a friend’s Social QR code. JerryOke does not save or upload camera images.</p>
 
     <h2>Microphone</h2>
     <p>JerryOke uses the microphone only when you start one of these features:</p>
@@ -45,50 +89,72 @@
     </ul>
     <p>Coaching and the pitch pipe do not send microphone audio to a JerryOke server. They do not score your singing against YouTube or a licensed melody catalog.</p>
 
-    <h2>Location</h2>
-    <p>Location access is optional. If you allow <strong>When In Use</strong> location, JerryOke uses it only to help find karaoke venues, show about how far they are, and fill a night-log venue name from Apple Maps.</p>
-    <p>If you decline, you type the venue yourself. The map still works and centers on Colorado Springs, Colorado.</p>
-
     <h2>Maps</h2>
     <p>The in-app map and venue name lookup use Apple MapKit. Apple may process map-related requests under Apple’s privacy practices.</p>
 
-    <h2>YouTube</h2>
-    <p>JerryOke opens YouTube outbound in the YouTube app or in Safari. It does not play YouTube in-app, does not embed YouTube, does not download videos or karaoke audio, and does not provide lyrics.</p>
-    <p>If a YouTube Data API key is configured in a given build, JerryOke may send search queries (title and artist) to the YouTube Data API to find original or karaoke video IDs. Google and YouTube may process those queries under their own terms and privacy policies. You can always paste a YouTube ID yourself. Auto-fill and Update Catalog fill a missing original link and a missing karaoke link, and they leave a link you already set.</p>
-
-    <h2>Musical Key and tempo</h2>
-    <p>You can type Musical Key and tempo (BPM). If Auto-fill on save is on, and a GetSongBPM key is configured in that build, JerryOke may send the song title and artist to GetSongBPM at <code>api.getsong.co</code> to fill an empty key and an empty tempo. It does not replace a key or tempo you already entered. If that service is unavailable, or no key is configured, the fields stay blank for you to type.</p>
-
-    <h2>Auto-fill on save</h2>
-    <p>Auto-fill on save is on unless you turn it off in Settings. After you save a song in Catalog or Practice, JerryOke can fill fields that are still empty. It re-checks each field before writing and does not replace a value you typed. Update Catalog runs the same fill for songs already in the library.</p>
-    <p>Depending on what is still empty, and which keys are configured, that fill can send the song title and artist to:</p>
+    <h2>AI features: Ask and auto-fill</h2>
+    <p>Ask and auto-fill on save can use an AI provider. You choose the provider in Settings.</p>
+    <p><strong>Grok (the default).</strong> JerryOke does not keep an xAI key in the app. Requests go from the app to a JerryOke server function (a Google Firebase Cloud Function, called <code>grokProxy</code>) over HTTPS. The function adds the xAI key, sends the request to xAI at <code>api.x.ai</code>, and returns the answer. JerryOke fixes the model on the server, so the app cannot choose a different one.</p>
     <ul>
-      <li>Apple’s iTunes Search service, for a genre name.</li>
-      <li>GetSongBPM at <code>api.getsong.co</code>, for tempo and musical key only. It is not used for YouTube links.</li>
-      <li>The YouTube Data API, for an original-artist video and a karaoke video.</li>
-      <li>The AI provider you choose in Settings, for genre detail, theme tags, and an estimated vocal range labeled “est.” in the app.</li>
+      <li><strong>What is sent.</strong> For auto-fill: the song title and artist, for fields that are still empty. For Ask: the question you type, plus the song titles, artists, theme tags, and genres for the songs in the scope you choose. It does not send YouTube links, musical keys, notes, practice stats, dates, or your name.</li>
+      <li><strong>An anonymous ID.</strong> To use Grok, the app signs your installation in to Firebase Authentication anonymously and in the background. This is not an account you log in to. Firebase creates a random user ID for it. If you also sign in to Social, Grok requests use your Social user ID instead. Firebase App Check (using Apple’s App Attest) confirms that a request comes from the genuine JerryOke app.</li>
+      <li><strong>Daily limits.</strong> The function counts requests and estimated cost per user ID per day, and for the whole app per day, and stops answering when a limit is reached. These counters are stored in Firestore with the user ID in the record name. By default the limits are 60 requests and 1 US dollar per user ID per day, and 10 US dollars for the whole app per day.</li>
+      <li><strong>Logs.</strong> The function writes a log line with the purpose of the request (Ask or auto-fill), the first six characters of the user ID, the status, token counts, and estimated cost. It does not log the song text or your question.</li>
+      <li><strong>xAI.</strong> xAI’s current API documentation says xAI does not train on API inputs or outputs without your permission. By default, xAI may keep API requests for a limited time (described as 30 days) for abuse checks, then delete them. JerryOke asks xAI not to store the request for later retrieval. That is not the same as zero data retention, which is a separate setting on the xAI account.</li>
+      <li><strong>If the function is switched off,</strong> the app says that AI is temporarily unavailable.</li>
     </ul>
-    <p>The default AI is Grok (xAI), using a key built into the app. That choice sends the song title and artist to xAI. Apple on-device, on iPhones where Apple’s on-device model is available, stays on the iPhone and does not send the song title, artist, or an Ask question off the phone. If you choose your own key, OpenAI, Anthropic (Claude), Google (Gemini), or xAI receive that same song title and artist under the key you entered. A key you enter is stored in the iPhone Keychain for this device only. It is not synced and it is not sent to a JerryOke server. If the provider you chose has no key, or it fails, JerryOke skips that step. It does not switch to the app-funded Grok key.</p>
+    <p><strong>Apple on-device.</strong> On iPhones where Apple’s on-device model is available, choosing it keeps the song title, artist, and your Ask question on the iPhone.</p>
+    <p><strong>Your own key.</strong> If you choose OpenAI, Anthropic (Claude), Google (Gemini), or xAI with a key you enter, the same kind of request goes straight from your iPhone to that provider under that provider’s terms. The key is stored in the iPhone Keychain for this device only. It is not synced and is not sent to JerryOke. If the provider you chose has no key, or it fails, JerryOke skips that step. It does not switch to the app-funded Grok.</p>
+    <p>Keyword search stays on your iPhone and is not sent anywhere. Do not type personal information into Ask.</p>
 
-    <h2>Ask</h2>
-    <p>If you use Ask, JerryOke sends the song titles, artists, theme tags, and genres for the songs in the scope you choose, plus the question you type, to the same AI provider you chose for auto-fill. It does not send YouTube links, musical keys, notes, practice stats, dates, your name, or a device identifier. Keyword search stays on your iPhone and is not sent.</p>
-    <p>JerryOke sends this only when you run Ask, and only if Ask is turned on. The first time you use a provider, the app explains this and asks you to continue. You can turn Ask off in Settings. Do not type personal information into Ask.</p>
-    <p>When the provider is Grok, the request goes to xAI at api.x.ai. xAI’s current API documentation says xAI does not train on API inputs or outputs without your permission. By default, xAI may keep API requests for a limited time (described as 30 days) for abuse checks, then delete them. The app asks xAI not to store the request for later retrieval. That is not the same as zero data retention, which is a separate setting on the xAI key. OpenAI, Anthropic, and Google process the same kind of text under their own terms when you choose them and save your own key.</p>
+    <h2>Other lookups</h2>
+    <p><strong>Genre and key.</strong> Auto-fill and Update Catalog can send a song’s title and artist to Apple’s iTunes Search service for a genre name, and, if a key is configured in that build, to GetSongBPM at <code>api.getsong.co</code> for tempo and musical key. They fill only empty fields and never replace a value you typed. You can turn off Auto-fill on save in Settings.</p>
+    <p><strong>YouTube.</strong> JerryOke opens YouTube outbound in the YouTube app or in Safari. It does not play YouTube in-app, does not embed YouTube, does not download videos or karaoke audio, and does not provide lyrics. If a YouTube Data API key is configured in a given build, JerryOke may send search queries (title and artist) to the YouTube Data API to find video IDs. Google and YouTube may process those queries under their own terms. You can always paste a YouTube ID yourself.</p>
 
     <h2>Send Feedback</h2>
-    <p>Send Feedback lets you email a message to the JerryOke feedback inbox at chief-novus@agentmail.to. The message includes the text you write, the app version, the iOS version, and a reply email only if you type one. It does not include your catalog. You send it with the iPhone Mail app. If Mail is not set up, JerryOke opens a mailto link or copies the message so you can paste it. JerryOke does not run its own mail server and does not embed a mail password or mail API key.</p>
+    <p>Send Feedback lets you email a message to the JerryOke feedback inbox. The message includes the text you write, the app version, the iOS version, and a reply email only if you type one. It does not include your catalog. You send it with the iPhone Mail app. If Mail is not set up, JerryOke opens a mailto link or copies the message so you can paste it. JerryOke does not run its own mail server and does not embed a mail password or mail API key.</p>
 
-    <h2>Genre lookup</h2>
-    <p>Auto-fill and Update Catalog can send a song’s title and artist to Apple’s iTunes Search service to read a genre name (primaryGenreName). They fill an empty Genre field and do not send the rest of your library. You can also type a genre yourself. A genre you typed is not replaced. If iTunes filled the genre, the AI provider you chose may add a more specific sub-genre after it.</p>
+    <h2>Who receives information</h2>
+    <ul>
+      <li><strong>Apple</strong>: Sign in with Apple, iCloud, MapKit, ShazamKit, iTunes Search, and App Attest, under Apple’s privacy practices.</li>
+      <li><strong>Google</strong>: Firebase Authentication, Cloud Firestore, Cloud Functions, App Check, and Cloud Logging, which store and process the Social, usage-limit, and log data described above for JerryOke.</li>
+      <li><strong>xAI</strong>: Grok requests that go through the JerryOke server function.</li>
+      <li><strong>Providers you choose</strong>: OpenAI, Anthropic, Google (Gemini), or xAI, when you add your own key. GetSongBPM and YouTube, as described above.</li>
+      <li><strong>Other members of your groups</strong>: the group information described above.</li>
+    </ul>
+    <p>JerryOke does not sell personal information and does not share it for advertising.</p>
 
     <h2>Analytics, tracking, and advertising</h2>
-    <p>JerryOke does not include analytics, tracking, or ads. It does not use the App Tracking Transparency prompt.</p>
+    <p>JerryOke does not include analytics, crash-reporting, tracking, or ads. It does not use the App Tracking Transparency prompt. The Firebase parts that JerryOke uses are Core, Authentication, App Check, Cloud Functions, and Firestore.</p>
 
-    <h2>Accounts and servers</h2>
-    <p>JerryOke does not require an account or login. There is no JerryOke server. Song lists are not stored on a JerryOke server.</p>
+    <h2>How long information is kept</h2>
+    <ul>
+      <li><strong>On your iPhone and iCloud:</strong> until you delete it, delete the app, or remove the iCloud copy.</li>
+      <li><strong>Social account, groups, memberships, and check-ins:</strong> until you delete your Social account. JerryOke does not delete them automatically.</li>
+      <li><strong>Daily Grok usage counters:</strong> counters tied to your Social user ID are deleted when you delete your Social account. Counters tied to an anonymous Grok-only ID are not deleted automatically, and the app has no button to delete them. You can ask for them to be removed using the contact details below. Whole-app daily totals are not tied to a person and are kept.</li>
+      <li><strong>Server logs:</strong> Google Cloud Logging keeps the function logs for the period set on the JerryOke Google Cloud project. Google’s default is 30 days. Logs are not deleted when you delete your account.</li>
+      <li><strong>xAI:</strong> as described in the AI section.</li>
+    </ul>
+
+    <h2>Deleting your information</h2>
+    <p>To delete your Social account, go to Settings → Social → <strong>Delete account</strong>. JerryOke asks you to confirm, then asks you to use Sign in with Apple once more. That second sign-in lets JerryOke revoke the Apple sign-in token. Deletion runs on your iPhone right away. It is not a background job.</p>
+    <p>It deletes:</p>
+    <ul>
+      <li>your Social profile (your name, the 18+ confirmation time, and the creation time);</li>
+      <li>your list of groups;</li>
+      <li>your member record in each group, and your check-ins in each group;</li>
+      <li>your daily Grok usage counters;</li>
+      <li>your Firebase Authentication user, after the Apple sign-in token is revoked.</li>
+    </ul>
+    <p>If you were the only member of a group, JerryOke deletes the whole group. If other members remain, the group stays for them, with its venue name, venue location, the ID of the person who started it, and its invite code, and your member name and check-ins are removed. Deletion does not touch songs, nights, or practice on your iPhone, and does not remove whole-app usage totals, past server logs, or copies that Google keeps in backups for a limited time under its own terms.</p>
+    <p>To remove data from your iPhone, delete the app. To remove an iCloud copy, delete it in iCloud settings or in iCloud Drive.</p>
+
+    <h2>Children and age</h2>
+    <p>Social groups are for people 18 or older, based on your own declaration. JerryOke does not knowingly collect personal information from children for Social. The rest of JerryOke does not need an account.</p>
 
     <h2>Contact</h2>
-    <p>For privacy questions, use the <a href="support.html">support page</a> or open a public GitHub Issue on this repository:</p>
+    <p>For privacy questions or to ask for a record to be removed, email <a href="mailto:support_appdev@novus-ps.com">support_appdev@novus-ps.com</a>.</p>
+    <p>You can also use the <a href="support.html">support page</a> or open a public GitHub Issue on this repository. Issues are public, so do not include personal information you do not want posted:</p>
     <p><a href="https://github.com/jnowosatko-ai/jerryoke-legal/issues">https://github.com/jnowosatko-ai/jerryoke-legal/issues</a></p>
 
     <h2>Changes</h2>

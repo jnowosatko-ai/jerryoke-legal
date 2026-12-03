@@ -19,6 +19,7 @@
   </header>
   <main>
     <p>JerryOke is provided by <strong>Jerome Nowosatko</strong>, an individual. This policy describes how the JerryOke iPhone app handles information, including the optional Social features added in version 1.3.</p>
+    <p>JerryOke links to this privacy policy from Settings and from the Social sign-in screen.</p>
 
     <h2>The short version</h2>
     <ul>
@@ -76,6 +77,7 @@
       <li>set a new group’s venue location, and check that you are within about 100 meters before you join a group or check in.</li>
     </ul>
     <p>If you decline, you type the venue yourself, the map centers on Colorado Springs, Colorado, and Social check-in stays off.</p>
+    <p>While you are signed in to Social, JerryOke checks your location each time you open the app to check you in at your group's venue. Saved group and check-in locations are visible to members of that group.</p>
 
     <h2>Camera</h2>
     <p>JerryOke uses the camera only when you choose to scan a friend’s Social QR code. JerryOke does not save or upload camera images.</p>
@@ -94,6 +96,7 @@
 
     <h2>AI features: Ask and auto-fill</h2>
     <p>Ask and auto-fill on save can use an AI provider. You choose the provider in Settings.</p>
+    <p>Auto-fill on save is on by default. Saving a song sends the song title and artist to Grok, the default provider, or to the provider you choose, and to the lookup services that fill empty fields. There is no consent sheet for auto-fill. Ask shows a consent sheet the first time you use it.</p>
     <p><strong>Grok (the default).</strong> JerryOke does not keep an xAI key in the app. Requests go from the app to a JerryOke server function (a Google Firebase Cloud Function, called <code>grokProxy</code>) over HTTPS. The function adds the xAI key, sends the request to xAI at <code>api.x.ai</code>, and returns the answer. JerryOke fixes the model on the server, so the app cannot choose a different one.</p>
     <ul>
       <li><strong>What is sent.</strong> For auto-fill: the song title and artist, for fields that are still empty. For Ask: the question you type, plus the song titles, artists, theme tags, and genres for the songs in the scope you choose. It does not send YouTube links, musical keys, notes, practice stats, dates, or your name.</li>
@@ -103,6 +106,7 @@
       <li><strong>xAI.</strong> xAI’s current API documentation says xAI does not train on API inputs or outputs without your permission. By default, xAI may keep API requests for a limited time (described as 30 days) for abuse checks, then delete them. JerryOke asks xAI not to store the request for later retrieval. That is not the same as zero data retention, which is a separate setting on the xAI account.</li>
       <li><strong>If the function is switched off,</strong> the app says that AI is temporarily unavailable.</li>
     </ul>
+    <p>Requests sent to Grok are kept by xAI for up to 30 days to monitor for abuse, then deleted, and are not used to train its models.</p>
     <p><strong>Apple on-device.</strong> On iPhones where Apple’s on-device model is available, choosing it keeps the song title, artist, and your Ask question on the iPhone.</p>
     <p><strong>Your own key.</strong> If you choose OpenAI, Anthropic (Claude), Google (Gemini), or xAI with a key you enter, the same kind of request goes straight from your iPhone to that provider under that provider’s terms. The key is stored in the iPhone Keychain for this device only. It is not synced and is not sent to JerryOke. If the provider you chose has no key, or it fails, JerryOke skips that step. It does not switch to the app-funded Grok.</p>
     <p>Keyword search stays on your iPhone and is not sent anywhere. Do not type personal information into Ask.</p>
@@ -112,6 +116,7 @@
     <p><strong>YouTube.</strong> JerryOke opens YouTube outbound in the YouTube app or in Safari. It does not play YouTube in-app, does not embed YouTube, does not download videos or karaoke audio, and does not provide lyrics. If a YouTube Data API key is configured in a given build, JerryOke may send search queries (title and artist) to the YouTube Data API to find video IDs. Google and YouTube may process those queries under their own terms. You can always paste a YouTube ID yourself.</p>
 
     <h2>Send Feedback</h2>
+    <p>Send Feedback lets you email a message to support_appdev@novus-ps.com.</p>
     <p>Send Feedback lets you email a message to the JerryOke feedback inbox. The message includes the text you write, the app version, the iOS version, and a reply email only if you type one. It does not include your catalog. You send it with the iPhone Mail app. If Mail is not set up, JerryOke opens a mailto link or copies the message so you can paste it. JerryOke does not run its own mail server and does not embed a mail password or mail API key.</p>
 
     <h2>Who receives information</h2>
